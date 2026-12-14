@@ -90,9 +90,9 @@ input[type=text]{font:inherit;width:100%;padding:10px 12px;border-radius:var(--r
 
 <script>
 // --- logica ---
-const PRIMOS = ["León F.","Joaquín F.","Max F.","Gracia F.","Vicente P.","Martín P.","Pedro P.","Raimundo B.","José Tomás B.","Elisa B.","Agustina B.","Alicia B.","Canito B.","Caro B.","Clemente S.","Angelita S.","Mateo S."];
+const PRIMOS = ["León","Joaquín","Max","Gracia F.","Vicho","Martín","Pedro","Raimundo","José Tomás","Elisa","Agustina","Alicia","Canito","Caro","Clemente","Angelita","Mateo"];
 // [pareja, primo]
-const PAREJAS = [["Mila E.","León F."],["Victoria R.","Joaquín F."],["Jo M.","Max F."],["Trini M.","Vicente P."],["Bernardita V.","Martín P."],["Flo E.","Pedro P."],["Gracia A.","José Tomás B."],["Vicente E.","Alicia B."],["","Mateo S."]];
+const PAREJAS = [["Mila","León"],["Victoria","Joaquín"],["Jo","Max"],["Trini","Vicho"],["Bernardita","Martín"],["Flo","Pedro"],["Gracia A.","José Tomás"],["Vicente","Alicia"],["","Mateo"]];
 
 function sortear(nombres, vetados, azar = Math.random) {
   const veto = (a, b) => a === b || vetados.some(([x, y]) => (x === a && y === b) || (x === b && y === a));
